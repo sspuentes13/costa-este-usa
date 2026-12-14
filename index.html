@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Costa Este de EE. UU. · Mapa y planes</title>
+  <meta name="description" content="Planes por día en Washington DC, Arlington, Baltimore, Filadelfia y Nueva York: actividades gratis y de pago, costos estimados y restaurantes.">
+  <link rel="stylesheet" href="css/leaflet.css">
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+  <header>
+    <h1>Costa Este de EE. UU.</h1>
+    <p>Mapa y planes por día · Washington DC, Arlington, Baltimore, Filadelfia y Nueva York</p>
+  </header>
+
+  <nav id="filtros" aria-label="Filtrar por ciudad"></nav>
+
+  <main>
+    <section id="lista" aria-label="Planes por día"></section>
+    <div id="mapa" role="region" aria-label="Mapa"></div>
+  </main>
+
+  <footer>
+    <div class="leyenda">
+      <span><i class="pt gratis"></i> Gratis</span>
+      <span><i class="pt pago"></i> De pago</span>
+      <span><i class="pt comida"></i> Restaurante</span>
+    </div>
+    <p>Los costos son estimados por persona en dólares. Precios y horarios cambian: confírmalos en la página oficial antes de ir.</p>
+    <p>Mapa © colaboradores de OpenStreetMap.</p>
+  </footer>
+
+  <script src="js/leaflet.js"></script>
+  <script src="js/datos.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
